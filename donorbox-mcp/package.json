@@ -15,7 +15,7 @@
     "donations",
     "model-context-protocol"
   ],
-  "author": "Abdul Boudiaf",
+  "author": "algeriankilla",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
